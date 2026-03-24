@@ -1,0 +1,10 @@
+[project]
+name = "better-collection"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.10"
+dependencies = [
+    "gppt>=4.3.0",
+    "pixivpy3>=3.7.5",
+]
